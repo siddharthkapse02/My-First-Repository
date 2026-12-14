@@ -1,2 +1,2 @@
 # My-First-Repository
-Author - Siddharth Kapse
+Author - Siddharth
